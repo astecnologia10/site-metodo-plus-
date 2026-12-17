@@ -2,3 +2,7 @@ node_modules/
 dist/
 .DS_Store
 Thumbs.db
+
+# Material de origem (fotos e documentos), não usado pelo site
+informaçoes metodo plus/
+noticias metodo plus/

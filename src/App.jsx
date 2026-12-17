@@ -1,4 +1,5 @@
 import { Routes, Route } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import ScrollToTop from './layout/ScrollToTop.jsx'
 import HomePage from './pages/HomePage.jsx'
 import CalendarioPage from './pages/CalendarioPage.jsx'
@@ -13,6 +14,7 @@ export default function App() {
         <Route path="/calendario" element={<CalendarioPage />} />
         <Route path="/portal" element={<PortalPage />} />
       </Routes>
+      <Analytics />
     </>
   )
 }
